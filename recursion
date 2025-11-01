@@ -1,0 +1,19 @@
+#include <iostream>
+using namespace std;
+void p(string name, int age){
+    if (age>2025){
+        return;
+    }
+    cout<<name<<" "<<age<<endl;
+    return p(name, age + 1);
+}
+int main(){
+    string name;
+    int age;
+    cout<<"enter your name: ";
+    cin>>name;
+    cout<<"enter your age: ";
+    cin>>age;
+    p(name, age);
+    return 0;
+}
